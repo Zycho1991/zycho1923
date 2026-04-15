@@ -1,0 +1,12 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
+import "TabBase.idl";
+
+namespace Microsoft.Terminal.App
+{
+    [default_interface] runtimeclass SettingsTab : TabBase
+    {
+        void UpdateSettings(Microsoft.Terminal.Settings.Model.CascadiaSettings settings);
+    }
+}
