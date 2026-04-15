@@ -1,0 +1,58 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
+#pragma once
+
+#include "LaunchViewModel.g.h"
+#include "ViewModelHelpers.h"
+#include "Utils.h"
+
+namespace winrt::Microsoft::Terminal::Settings::Editor::implementation
+{
+    struct LaunchViewModel : LaunchViewModelT<LaunchViewModel>, ViewModelHelper<LaunchViewModel>
+    {
+    public:
+        LaunchViewModel(MTSM::CascadiaSettings settings);
+
+        winrt::hstring LaunchParametersCurrentValue();
+        double InitialPosX();
+        double InitialPosY();
+        void InitialPosX(double xCoord);
+        void InitialPosY(double yCoord);
+        void UseDefaultLaunchPosition(bool useDefaultPosition);
+        bool UseDefaultLaunchPosition();
+
+        IInspectable CurrentDefaultProfile();
+        void CurrentDefaultProfile(const IInspectable& value);
+        WFC::IObservableVector<MTSM::Profile> DefaultProfiles() const;
+
+        IInspectable CurrentDefaultTerminal();
+        void CurrentDefaultTerminal(const IInspectable& value);
+        WFC::IObservableVector<MTSM::DefaultTerminal> DefaultTerminals() const;
+
+        // We cannot use the macro for LaunchMode because we want to insert an event into the setter
+        WF::IInspectable CurrentLaunchMode();
+        void CurrentLaunchMode(const WF::IInspectable& enumEntry);
+        WFC::IObservableVector<winrt::Microsoft::Terminal::Settings::Editor::EnumEntry> LaunchModeList();
+
+        GETSET_BINDABLE_ENUM_SETTING(FirstWindowPreference, MTSM::FirstWindowPreference, _Settings.GlobalSettings().FirstWindowPreference);
+        GETSET_BINDABLE_ENUM_SETTING(WindowingBehavior, MTSM::WindowingMode, _Settings.GlobalSettings().WindowingBehavior);
+
+        PERMANENT_OBSERVABLE_PROJECTED_SETTING(_Settings.GlobalSettings(), CenterOnLaunch);
+        PERMANENT_OBSERVABLE_PROJECTED_SETTING(_Settings.GlobalSettings(), StartOnUserLogin);
+        PERMANENT_OBSERVABLE_PROJECTED_SETTING(_Settings.GlobalSettings(), InitialRows);
+        PERMANENT_OBSERVABLE_PROJECTED_SETTING(_Settings.GlobalSettings(), InitialCols);
+
+    private:
+        MTSM::CascadiaSettings _Settings;
+        bool _useDefaultLaunchPosition;
+
+        WFC::IObservableVector<winrt::Microsoft::Terminal::Settings::Editor::EnumEntry> _LaunchModeList;
+        WFC::IMap<MTSM::LaunchMode, winrt::Microsoft::Terminal::Settings::Editor::EnumEntry> _LaunchModeMap;
+    };
+};
+
+namespace winrt::Microsoft::Terminal::Settings::Editor::factory_implementation
+{
+    BASIC_FACTORY(LaunchViewModel);
+}

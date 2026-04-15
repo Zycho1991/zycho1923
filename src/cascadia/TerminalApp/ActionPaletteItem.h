@@ -1,0 +1,26 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
+#pragma once
+
+#include "PaletteItem.h"
+#include "ActionPaletteItem.g.h"
+
+namespace winrt::TerminalApp::implementation
+{
+    struct ActionPaletteItem : ActionPaletteItemT<ActionPaletteItem, PaletteItem>
+    {
+        ActionPaletteItem() = default;
+        ActionPaletteItem(const MTSM::Command& command);
+
+        WINRT_PROPERTY(MTSM::Command, Command, nullptr);
+
+    private:
+        WUX::Data::INotifyPropertyChanged::PropertyChanged_revoker _commandChangedRevoker;
+    };
+}
+
+namespace winrt::TerminalApp::factory_implementation
+{
+    BASIC_FACTORY(ActionPaletteItem);
+}
