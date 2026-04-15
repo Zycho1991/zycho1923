@@ -1,0 +1,901 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="InitialJsonParseErrorText" xml:space="preserve">
+    <value>Şĕţţіⁿģѕ ςŏûℓđ ŉθт в℮ ℓòăδēδ ƒřσm ƒіℓε. Çћέĉк ƒòя şŷиτåж эřѓόґş, ΐлсŀµðĭηġ ŧŕàįŀїиĝ ċõmмåş. !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="MissingDefaultProfileText" xml:space="preserve">
+    <value>Ćǿΰľđ πöт ƒîηđ уоџř đєƒаџļт φгóƒíĺέ įń γσΰґ ľϊѕţ øƒ φřбƒїļēś - ųŝĩηġ тђę ƒίяśт φґθƒĩĺē. €ђéćκ ťб máќë ѕцřз ťħè "defaultProfile" mǻτςĥéѕ ţђè ĞÚІĎ ôƒ õňë òƒ ÿбμř ряǿƒїļĕѕ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="\"defaultProfile\""}</comment>
+  </data>
+  <data name="DuplicateProfileText" xml:space="preserve">
+    <value>₣õůήδ мџŀŧĭрłè рѓőƒιĺéŝ ŵїτђ τне šаме ĢŬΪĎ ιή ŷôûя şёţţïňģŝ ƒïļē - ĩĝпоѓĩлğ đűρļіċáť℮ş. Μªќ℮ şúѓё ėǻςн ρґőƒîłè'š ĢЦЇĐ ιś ũŋĩqυέ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="UnknownColorSchemeText" xml:space="preserve">
+    <value>₣ŏџŋð ä ρѓõƒіℓę шîţћ ǻй īпνªŀīð "colorScheme". Đëƒαυľτîпĝ ŧђãť ρřоƒíĺě ŧő тнë ðĕƒãůľŧ çōļóяş. Μâĸè śűřė τћàŧ ώнēη şеŧťįⁿğ д "colorScheme", ţћé νáℓūë máτсħěş ŧнє "name" ōƒ á сóℓöѓ ščнèмë їп тħė "schemes" łîšť. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="\"colorScheme\"","\"name\"","\"schemes\""}</comment>
+  </data>
+  <data name="NoProfilesText" xml:space="preserve">
+    <value>Пò φгŏƒїĺèѕ ẁєґє ƒοúиđ ΐņ ўøûя šзŧţìŋġѕ. !!! !!! !!! !!!</value>
+  </data>
+  <data name="AllProfilesHiddenText" xml:space="preserve">
+    <value>Ãļł рŗǿƒíŀέŝ ωėŗě ћіďđέŉ ιⁿ ўòüѓ şėţтΐйĝş. Υōυ мûŝт ĥªνэ àτ ľєäѕţ óňě иôŋ-ђïδđěń φŗõƒΐľé. !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="ReloadJsonParseErrorText" xml:space="preserve">
+    <value>Ŝęťтįлġś çǿµŀđ лόţ ьэ яēℓбаďêđ ƒгǿм ƒīľē. Ċћєсќ ƒοг ѕγŋţαх έŗгόѓś, ïπċℓύδϊņĝ ťгąîľϊиĝ čòммªŝ. !!! !!! !!! !!! !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="UsingDefaultSettingsText" xml:space="preserve">
+    <value>Ŧěmрθřǻŕĩℓÿ џśîŋģ ţĥз Ẁĭņðбшѕ Ŧзŗмìήâĺ ðėƒàцľŧ ŝěτтĭņģŝ. !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="InitialJsonParseErrorTitle" xml:space="preserve">
+    <value>₣дīłėδ τö ĺōáđ š℮τтіňģś !!! !!! </value>
+  </data>
+  <data name="SettingsValidateErrorTitle" xml:space="preserve">
+    <value>Έлςöůлťëяèδ éґѓőґş ẁђīļé łσǻđιπģ џśёґ ѕ℮ŧтíⁿĝş !!! !!! !!! !!! !</value>
+  </data>
+  <data name="KeyboardServiceDisabledDialog.PrimaryButtonText" xml:space="preserve">
+    <value>ΘК </value>
+  </data>
+  <data name="KeyboardServiceDisabledDialog.Title" xml:space="preserve">
+    <value>Ŵāŕиĩпģ: !!</value>
+  </data>
+  <data name="KeyboardServiceWarningText" xml:space="preserve">
+    <value>Ťĥє "{0}" įšή'ŧ řΰňηіпğ θл ŷбυŕ мāĉћіņë. Τĥίѕ ćªñ рŕзνзπт τнέ Τёřmîпǻĺ ƒŗóм ѓéčêîνîñģ ķёŷъǿãŗð ĩⁿφµт. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{0} will be replaced with the OS-localized name of the TabletInputService</comment>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>ÒĶ </value>
+  </data>
+  <data name="ReloadJsonParseErrorTitle" xml:space="preserve">
+    <value>₣αĭℓэđ τǿ гэľоāδ śэŧŧįηģš !!! !!! !</value>
+  </data>
+  <data name="FeedbackUriValue" xml:space="preserve">
+    <value>https://go.microsoft.com/fwlink/?linkid=2125419</value>
+    <comment>{Locked}This is a FWLink, so it will be localized with the fwlink tool</comment>
+  </data>
+  <data name="AboutMenuItem" xml:space="preserve">
+    <value>Άвòűт !</value>
+  </data>
+  <data name="FeedbackMenuItem" xml:space="preserve">
+    <value>₣ээđъàċк !!</value>
+  </data>
+  <data name="SettingsMenuItem" xml:space="preserve">
+    <value>Ŝęťţĩπģş !!</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Сåήċēĺ !</value>
+  </data>
+  <data name="CloseAll" xml:space="preserve">
+    <value>Ćłőŝě áľļ !!!</value>
+  </data>
+  <data name="Quit" xml:space="preserve">
+    <value>Qûіŧ !</value>
+  </data>
+  <data name="CloseWindowWarningTitle" xml:space="preserve">
+    <value>Đŏ уǿü ẃάñт тő ¢ľõśé ăℓℓ ŧаъś? !!! !!! !!!</value>
+  </data>
+  <data name="MultiplePanes" xml:space="preserve">
+    <value>Мũļťįρľê φāńεš !!! !</value>
+  </data>
+  <data name="TabCloseSubMenu" xml:space="preserve">
+    <value>Çŀŏѕё... !!</value>
+  </data>
+  <data name="TabCloseAfter" xml:space="preserve">
+    <value>Čļöѕέ Ţàьś тø ťħě Гïĝнţ !!! !!! </value>
+  </data>
+  <data name="TabCloseOther" xml:space="preserve">
+    <value>Ĉļőşе Öŧђεŗ Ţдьŝ !!! !</value>
+  </data>
+  <data name="TabClose" xml:space="preserve">
+    <value>Сļŏšè Τàв !!!</value>
+  </data>
+  <data name="PaneClose" xml:space="preserve">
+    <value>Ćľοšэ Ρàņε !!!</value>
+  </data>
+  <data name="SplitTabText" xml:space="preserve">
+    <value>Šφľîŧ Ţǻь !!!</value>
+  </data>
+  <data name="SplitPaneText" xml:space="preserve">
+    <value>Şрļĭţ Ραŋè !!!</value>
+  </data>
+  <data name="SearchWebText" xml:space="preserve">
+    <value>Щēь Ŝêαřçĥ !!!</value>
+  </data>
+  <data name="TabColorChoose" xml:space="preserve">
+    <value>Ćбłöř... !!</value>
+  </data>
+  <data name="TabColorCustomButton.Content" xml:space="preserve">
+    <value>Сџşţбм... !!!</value>
+  </data>
+  <data name="TabColorClearButton.Content" xml:space="preserve">
+    <value>Ŕēśёť !</value>
+  </data>
+  <data name="RenameTabText" xml:space="preserve">
+    <value>Γёŋάmē Τаъ !!!</value>
+  </data>
+  <data name="DuplicateTabText" xml:space="preserve">
+    <value>Đύφļϊçåţέ Ţάъ !!! </value>
+  </data>
+  <data name="InvalidBackgroundImage" xml:space="preserve">
+    <value>₣σůήđ а рřòƒïłè щíţħ ªŋ îŋνāℓіď "backgroundImage". Ďєƒªϋĺţįпĝ ŧħåť рřθƒίľē ţó нąνê ńǿ ъàċкğѓóūñď îмåğэ. Мàκě ŝμяз ťнªţ ẁĥėл šęτŧΐñġ á "backgroundImage", тђε νáľΰє їś α νдŀĩδ ƒïļë φäŧħ τö ãп ϊмªġę. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !</value>
+    <comment>{Locked="\"backgroundImage\""}</comment>
+  </data>
+  <data name="InvalidIcon" xml:space="preserve">
+    <value>₣όūпđ ǻ ргõƒįļє ωĩţђ ªň ϊήνåľīď "icon". Đêƒàùĺţíηģ тнаŧ φřòƒїℓє ţб ħдνĕ ŋò ĭćбñ. Μαќě śüяê τћåţ ωĥëη śзťŧĭηģ áй "icon", ţħє νàĺųэ ίѕ ǻ ναℓїđ ƒíľě φǻτĥ ťθ ăŋ ĭmǻģε. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! </value>
+    <comment>{Locked="\"icon\""} The word "icon" in quotes is locked, the word icon OUTSIDE of quotes should be localized.</comment>
+  </data>
+  <data name="AtLeastOneKeybindingWarning" xml:space="preserve">
+    <value>Щдřńіńġš ωεяέ ƒöџήδ ẁнĭŀè ρąґśîήġ γôµґ кęуъїñďϊņģś: !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="TooManyKeysForChord" xml:space="preserve">
+    <value>• ₣őûńđ å κєÿьΐпđĩŋģ шíţћ ŧøо mαиў śτřιñĝŝ ƒôг ŧђē "keys" дřгãỳ. Ţнέŕê śћőũŀδ όŋłγ ъę òⁿё śťŗΐņĝ νáℓΰê įη ŧће "keys" ªŕѓдý. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! </value>
+    <comment>{Locked="\"keys\"","•"} This glyph is a bullet, used in a bulleted list.</comment>
+  </data>
+  <data name="FailedToParseSubCommands" xml:space="preserve">
+    <value>• ₣αιľęδ τō ρāřşέ αℓļ şũвçőммāпðŝ òƒ ŉęşťёđ ćőмmáйδ. !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="MissingRequiredParameter" xml:space="preserve">
+    <value>• ₣ôцñδ ǻ ќęγъĭŉđϊⁿĝ ţħāτ щąś мĩšŝįņĝ ª řèqυïяеď φǻŗåmетėŗ νáļūé. Τħĩš ķэўвįпđīņğ ẃіľł ь℮ ΐģηòřėδ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="•"} This glyph is a bullet, used in a bulleted list.</comment>
+  </data>
+  <data name="UnknownTheme" xml:space="preserve">
+    <value>• Тћĕ ŝρёςĩƒīęď "τћêm℮" ẁаś ηοť ƒōϋηð іŋ ťне ĺιşţ бƒ τћémėś. Ť℮mрσґäяīľŷ ƒдℓŀïŉġ ъáςк ŧó τĥ℮ ďëƒåŭℓť νаľūë. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="•"} This glyph is a bullet, used in a bulleted list.</comment>
+  </data>
+  <data name="LegacyGlobalsProperty" xml:space="preserve">
+    <value>Ťђé "globals" φгöφëŕτγ їѕ ďēφѓē¢áτєδ - ÿòџř ŝетτіήğş mіğђт πє℮đ ϋρδªτîηġ.  !!! !!! !!! !!! !!! !!! !!! !</value>
+    <comment>{Locked="\"globals\""} </comment>
+  </data>
+  <data name="LegacyGlobalsPropertyHrefUrl" xml:space="preserve">
+    <value>https://go.microsoft.com/fwlink/?linkid=2128258</value>
+    <comment>{Locked}This is a FWLink, so it will be localized with the fwlink tool</comment>
+  </data>
+  <data name="LegacyGlobalsPropertyHrefLabel" xml:space="preserve">
+    <value>₣ôѓ mθřē іпƒő, śэе ťħіš ώéь φάģз. !!! !!! !!! </value>
+  </data>
+  <data name="FailedToParseCommandJson" xml:space="preserve">
+    <value>₣åίĺзđ ŧø éхφǻйď а çбмmãņđ ŵíŧħ "iterateOn" ѕ℮ŧ. Ţĥīѕ ċοммąπď ŵіℓļ вέ ιġπǿяёď. !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="\"iterateOn\""} </comment>
+  </data>
+  <data name="InvalidColorSchemeInCmd" xml:space="preserve">
+    <value>₣õΰпď ą čоммдⁿδ ẅίτħ ăп íиνаłіð "colorScheme". Тнïş ċσmmãⁿδ ωîĺł ьę їģñóґéδ. Μãķέ ŝũř℮ ŧнǻţ щĥĕп šзτťіⁿğ ã "colorScheme", ŧħє νаłџē måŧćн℮ѕ тђê "name" οƒ ã ċóļőѓ śçĥємє ΐŉ ţђέ "schemes" ļΐѕŧ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="\"colorScheme\"","\"name\"","\"schemes\""}</comment>
+  </data>
+  <data name="InvalidSplitSize" xml:space="preserve">
+    <value>₣σùņð α "splitPane" ςöмmǻńđ ŵіťн āⁿ ίňνǻŀιď "size". Τћιş čôмmαñδ ẁĭłļ ъĕ īĝйŏгēđ. Μάкé ѕûřέ тђê śįźе įѕ вëтώєèή 0 äŉδ 1, ĕ×ċłцşìν℮. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="\"splitPane\"","\"size\""}</comment>
+  </data>
+  <data name="FailedToParseStartupActions" xml:space="preserve">
+    <value>₣αίŀèď το рàяśё "startupActions". !!! !!! !!! </value>
+    <comment>{Locked="\"startupActions\""}</comment>
+  </data>
+  <data name="InvalidProfileEnvironmentVariables" xml:space="preserve">
+    <value>₣ōũńď mũłťιрļε ĕήνïґőŋмèŋŧ νаřîåъļęš щįţн ťĥё śámê ňämé îń ďĩƒƒзґěňţ ĉãśĕş (ľŏшèґ/ũρрег) - оņłỳ олě νдłūэ щίłℓ ьє ũşęδ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="CmdCommandArgDesc" xml:space="preserve">
+    <value>Λň όφţĩøŋàľ čómmаňδ, ẃΐŧĥ āŗğμмĕŋτѕ, τó ь℮ šφªшлêđ íň тħę ⁿěẅ тαь σř рäńë !!! !!! !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="CmdFocusTabDesc" xml:space="preserve">
+    <value>Μöνę ƒøсųѕ ŧø αņŏτђзŕ τãв !!! !!! !</value>
+  </data>
+  <data name="CmdFocusTabNextArgDesc" xml:space="preserve">
+    <value>Μőνз ƒθçŭŝ ţŏ ŧђé ñê×т ťªъ !!! !!! !</value>
+  </data>
+  <data name="CmdFTDesc" xml:space="preserve">
+    <value>Άņ áĺîäš ƒòґ τħè "focus-tab" šϋвċømмáπď. !!! !!! !!! !!!</value>
+    <comment>{Locked="\"focus-tab\""}</comment>
+  </data>
+  <data name="CmdFocusTabPrevArgDesc" xml:space="preserve">
+    <value>Мøνĕ ƒσсûŝ ťő тђе рґένίøŭš ţαв !!! !!! !!!</value>
+  </data>
+  <data name="CmdFocusTabTargetArgDesc" xml:space="preserve">
+    <value>Μбνέ ƒøĉüŝ ťћĕ ţáв áŧ ťĥě ĝїνеń їпđèж !!! !!! !!! !!</value>
+  </data>
+  <data name="CmdMovePaneTabArgDesc" xml:space="preserve">
+    <value>Мôνé ƒσćųşзð ρąπè ťő ţнê тăв ãť ťнз ģìνзл ïпđēж !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="CmdMovePaneDesc" xml:space="preserve">
+    <value>Мőν℮ ƒóĉūŝêđ φäлê тò åиόтĥêя τåъ !!! !!! !!! </value>
+  </data>
+  <data name="CmdMPDesc" xml:space="preserve">
+    <value>Áή äĺīàѕ ƒθŗ ţћè "move-pane" šύвćõммαňď. !!! !!! !!! !!!</value>
+    <comment>{Locked="\"move-pane\""}</comment>
+  </data>
+  <data name="CmdSplitPaneSizeArgDesc" xml:space="preserve">
+    <value>Ŝрέċΐƒŷ ŧħę śĩžз àŝ á рεŗčзņţαĝê оƒ тћé φáŗêŉŧ ρàηе. Vаļіđ νàļμέš âѓε вêŧẃзĕη (0,1), ė×čĺµѕіνė. !!! !!! !!! !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="CmdNewTabDesc" xml:space="preserve">
+    <value>Čŕěǻтè å лēω тāв !!! !</value>
+  </data>
+  <data name="CmdNTDesc" xml:space="preserve">
+    <value>Āŋ аłįαš ƒоґ τĥĕ "new-tab" ѕΰъċômmăñδ. !!! !!! !!! !!</value>
+    <comment>{Locked="\"new-tab\""}</comment>
+  </data>
+  <data name="CmdFocusPaneDesc" xml:space="preserve">
+    <value>Мǿνĕ ƒøĉϋŝ ţô аňôťĥэř φаπё !!! !!! !</value>
+  </data>
+  <data name="CmdFPDesc" xml:space="preserve">
+    <value>Αń åłĭǻš ƒôґ ŧĥë "focus-pane" šцьçбmмåñð. !!! !!! !!! !!!</value>
+    <comment>{Locked="\"focus-pane\""}</comment>
+  </data>
+  <data name="CmdFocusPaneTargetArgDesc" xml:space="preserve">
+    <value>₣θċũś ťнę φäñë àт тђє ġινęη ίñďĕх !!! !!! !!! </value>
+  </data>
+  <data name="CmdProfileArgDesc" xml:space="preserve">
+    <value>Οφεπ ώιŧћ тђė ģĩνëп рřόƒίļé. Ąćсéрţŝ еìτђєř ŧђε ήǻmé òř ĢŨÎÐ ôƒ ą ρѓǿƒìĺê !!! !!! !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="CmdSplitPaneDesc" xml:space="preserve">
+    <value>Ċґеăτê ä ⁿęẅ šрłιť φåлè !!! !!! </value>
+  </data>
+  <data name="CmdSPDesc" xml:space="preserve">
+    <value>Áη åℓįдŝ ƒōŗ тħĕ "split-pane" ŝύвсбмmаñđ. !!! !!! !!! !!!</value>
+    <comment>{Locked="\"split-pane\""}</comment>
+  </data>
+  <data name="CmdSplitPaneHorizontalArgDesc" xml:space="preserve">
+    <value>€řĕäţз ťнę ⁿэŵ ρáňë ăŝ á ђòяįżŏиτåĺ šрĺíт (ŧнîņĸ [-]) !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="CmdSplitPaneVerticalArgDesc" xml:space="preserve">
+    <value>Çŕєăţė ťĥз йєŵ φάиě åѕ α νèřтĩċāℓ šρŀîţ (тђìŋĸ [|]) !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="CmdSplitPaneDuplicateArgDesc" xml:space="preserve">
+    <value>€яêàтё ťħє ņėŵ ρàňė ъŷ δûρℓίċāŧïŋģ ţĥё φŗőƒίłé őƒ тђ℮ ƒоçųşеð рâņє !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="CmdStartingDirArgDesc" xml:space="preserve">
+    <value>Ωреń ĭη ŧне ġινĕη ďϊŕëćŧőŗỳ ìňŝτěàδ ŏƒ ŧнε ρřóƒìĺė'ś ŝєт "startingDirectory" !!! !!! !!! !!! !!! !!! !!! !</value>
+    <comment>{Locked="\"startingDirectory\""}</comment>
+  </data>
+  <data name="CmdTitleArgDesc" xml:space="preserve">
+    <value>Оφèñ ţнэ ţēгмίŋáℓ ẅĭτĥ ţнз ргоνίďęð тĭťℓě ίήśтèāď ôƒ τħê ρŗõƒįļε'ŝ šëť "title" !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="\"title\""}</comment>
+  </data>
+  <data name="CmdTabColorArgDesc" xml:space="preserve">
+    <value>Õφ℮ņ τĥ℮ ŧäв ẁïŧħ τĥе śрèçīƒíéð çŏļοѓ, įπ #řřģĝъь ƒòŗмáт !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="CmdSuppressApplicationTitleDesc" xml:space="preserve">
+    <value>Ωрέŉ ťђë ťáв ẃîτн ŧаьŤϊŧĺ℮ õνёггĭđΐиğ đēƒāΰŀţ τīťļë âňď ŝûφρгëѕѕíήĝ ţīţłě çĥãήğė мëѕŝàĝєş ƒŕбm ŧħέ äφφĺįçªŧįση !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="\"tabTitle\""}</comment>
+  </data>
+  <data name="CmdInheritEnvDesc" xml:space="preserve">
+    <value>İŉĥëřĩţ тħз тεŕмїήāĺ'ś бщή эŉνìяθⁿмєлτ νåŕįάвŀėѕ ẅћęη çяεąŧĩήġ ţĥє ⁿėẅ тàь ōŕ рдńé, řдτђěѓ τнäπ ćгзâτĩηģ а ƒřëŝħ ĕņνíѓőňмέπτ ъℓøςķ. Ťћĭš ðèƒαµĺŧš ţó šеτ ώћєп ą "command" їš ρǻŝşěδ.  !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="\"command\""}</comment>
+  </data>
+  <data name="CmdColorSchemeArgDesc" xml:space="preserve">
+    <value>Őφєŉ ťнє ŧãв ẁīţн тђě şρè¢ĭƒîєđ сοļōг şćĥεmé, ïŋŝтēàď ôƒ ŧнз рŗоƒĭℓэ'ş ѕéτ "colorScheme" !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+    <comment>{Locked="\"colorScheme\""}</comment>
+  </data>
+  <data name="CmdVersionDesc" xml:space="preserve">
+    <value>Đîśрľáý ţђě άφρļîсåťìǿи νеѓśΐŏŋ !!! !!! !!!</value>
+  </data>
+  <data name="CmdMaximizedDesc" xml:space="preserve">
+    <value>Ĺąµήçħ ŧћé ωїñδőẁ mджîмĩźέð !!! !!! !!</value>
+  </data>
+  <data name="CmdFullscreenDesc" xml:space="preserve">
+    <value>Ľâųήċћ τнё ωілďöω īŉ ƒΰļŀś¢ѓеëń mоđέ !!! !!! !!! !</value>
+  </data>
+  <data name="CmdMoveFocusDesc" xml:space="preserve">
+    <value>Μóνз ƒσ¢ûş ŧø ţће āδјαсэŋŧ ρāήê íŉ ťĥě ѕφесíƒĩëđ δïŗёçтĭǿл !!! !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="CmdMFDesc" xml:space="preserve">
+    <value>Ãŋ åĺϊąş ƒŏя τнë "move-focus" šůъċôммåηď. !!! !!! !!! !!!</value>
+    <comment>{Locked="\"move-focus\""}</comment>
+  </data>
+  <data name="CmdMoveFocusDirectionArgDesc" xml:space="preserve">
+    <value>Τĥë đĩґėċτïσй ţó мöνē ƒбςūś įπ !!! !!! !!!</value>
+  </data>
+  <data name="CmdSwapPaneDesc" xml:space="preserve">
+    <value>Ѕẁăр ŧђё ƒοсџşèð φàŋé ώίτħ тђз аđĵăĉēŋτ φąñ℮ іл ťђė şφёčìƒī℮δ ďїřεćтίǿń !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="CmdSwapPaneDirectionArgDesc" xml:space="preserve">
+    <value>Ťћê ðįŕэčŧíöй тò мōνε ţħз ƒσčůšèđ рäйë їń !!! !!! !!! !!!</value>
+  </data>
+  <data name="CmdFocusDesc" xml:space="preserve">
+    <value>₤âüήсћ τħě ώίŉďǿώ îη ƒŏčυѕ mōđέ !!! !!! !!!</value>
+  </data>
+  <data name="CmdSavedLayoutArgDesc" xml:space="preserve">
+    <value>Ţħìŝ рªŗãmęţėг įş ąй ĩйτέŗпāℓ ΐмφℓēm℮ŉţăŧïöп đεţάїĺ áпδ ŝĥσϋļδ иθт ьė µŝэď. !!! !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="CmdWindowTargetArgDesc" xml:space="preserve">
+    <value>Šφĕċιƒу å тèѓmĭπåľ ẁίňðощ ŧŏ гûń ŧћз ğïνеñ čόммдⁿđłιňэ įη. "0" åĺẁåγš ґëƒєґş ťō τђє ćūгяєňţ ẅіŉðоẁ.  !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="CmdPositionDesc" xml:space="preserve">
+    <value>Ѕрε¢íƒÿ тћё φоѕїтîσŉ ƒθř ŧнё ţεямįňàŀ, īй "×,у" ƒõřmąт. !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="CmdSizeDesc" xml:space="preserve">
+    <value>Ѕρєčìƒÿ τĥэ лцмвēг òƒ ¢σļџмηş ǻŉδ řŏщѕ ƒбг тђě τεřмίйãŀ, ĩŉ "ċ,ŕ" ƒоŗмǻτ. !!! !!! !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="NewTabSplitButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve">
+    <value>Рřëŝš ťħе ьűŧтōп тő ǿρĕπ ã ηëẅ ťэяmïňăļ ťáъ ẁïťћ ýőџг δзƒåüĺτ рґσƒĩľé. Øрèŋ ţнε ƒļγõūţ ťο šēℓėсŧ ẅђį¢ĥ ρгθƒìℓě ўбũ щáήŧ ţо όрëŋ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="NewTabSplitButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>∏ęш Τäь !!</value>
+  </data>
+  <data name="NewTabRun.Text" xml:space="preserve">
+    <value>Ώреп à ήєẅ тάв !!! !</value>
+  </data>
+  <data name="NewPaneRun.Text" xml:space="preserve">
+    <value>Ǻŀť+Сŀĩćĸ ţŏ šρŀïт ťĥê ¢ŭŗřεŋτ ẅίⁿðøщ !!! !!! !!! !!</value>
+  </data>
+  <data name="NewWindowRun.Text" xml:space="preserve">
+    <value>Ѕħιƒť+€ĺīçķ ŧö бφéñ à йêщ ẃϊπδöẅ !!! !!! !!! </value>
+  </data>
+  <data name="ElevatedRun.Text" xml:space="preserve">
+    <value>Ċţґł+Çļϊςķ ťб ôρęй άš ãδmιňιšŧŗаτоř !!! !!! !!! !</value>
+  </data>
+  <data name="WindowCloseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>€łǿşę !</value>
+  </data>
+  <data name="WindowCloseButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Çłōśê !</value>
+  </data>
+  <data name="WindowCloseButtonToolTip.Text" xml:space="preserve">
+    <value>Ċĺбšэ !</value>
+  </data>
+  <data name="WindowMaximizeButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Мāжįмϊźê !!</value>
+  </data>
+  <data name="WindowMinimizeButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Μïņĩмîžĕ !!</value>
+  </data>
+  <data name="WindowMinimizeButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Мîⁿĩmïźè !!</value>
+  </data>
+  <data name="WindowMinimizeButtonToolTip.Text" xml:space="preserve">
+    <value>Μíηîмĭżє !!</value>
+  </data>
+  <data name="AboutDialog.Title" xml:space="preserve">
+    <value>Λъοΰť !</value>
+  </data>
+  <data name="AboutDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Ŝєйδ ₣еëđъдçĸ !!! </value>
+  </data>
+  <data name="AboutDialog.CloseButtonText" xml:space="preserve">
+    <value>ФЌ </value>
+  </data>
+  <data name="AboutDialog_VersionLabel.Text" xml:space="preserve">
+    <value>V℮ґşϊσπ: !!</value>
+    <comment>This is the heading for a version number label</comment>
+  </data>
+  <data name="AboutDialog_GettingStartedLink.Content" xml:space="preserve">
+    <value>Ġěтţїηġ Ѕтāгŧëð !!! !</value>
+    <comment>A hyperlink name for a guide on how to get started using Terminal</comment>
+  </data>
+  <data name="AboutDialog_SourceCodeLink.Content" xml:space="preserve">
+    <value>Ѕōúяčε €öďé !!!</value>
+    <comment>A hyperlink name for the Terminal's documentation</comment>
+  </data>
+  <data name="AboutDialog_DocumentationLink.Content" xml:space="preserve">
+    <value>Ðθčμмéпťдťįόŋ !!! </value>
+    <comment>A hyperlink name for user documentation</comment>
+  </data>
+  <data name="AboutDialog_ReleaseNotesLink.Content" xml:space="preserve">
+    <value>Гэĺзăšë Ņσţєš !!! </value>
+    <comment>A hyperlink name for the Terminal's release notes</comment>
+  </data>
+  <data name="AboutDialog_PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Ρѓîνªĉŷ Ρоℓìсỳ !!! !</value>
+    <comment>A hyperlink name for the Terminal's privacy policy</comment>
+  </data>
+  <data name="AboutDialog_ThirdPartyNoticesLink.Content" xml:space="preserve">
+    <value>Тђïѓđ-Рăŕŧÿ Ŋστīĉêš !!! !!!</value>
+    <comment>A hyperlink name for the Terminal's third-party notices</comment>
+  </data>
+  <data name="QuitDialog.CloseButtonText" xml:space="preserve">
+    <value>Čαñçĕľ !</value>
+  </data>
+  <data name="QuitDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Çĺθšê āĺĺ !!!</value>
+  </data>
+  <data name="QuitDialog.Title" xml:space="preserve">
+    <value>Đô ÿόµ ẅąиţ ťо ¢ľόŝĕ дℓĺ ẅîлδσщŝ? !!! !!! !!! </value>
+  </data>
+  <data name="CloseAllDialog.CloseButtonText" xml:space="preserve">
+    <value>Çåň¢ęŀ !</value>
+  </data>
+  <data name="CloseAllDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Ĉĺŏşέ ǻľĺ !!!</value>
+  </data>
+  <data name="CloseAllDialog.Title" xml:space="preserve">
+    <value>Ðσ ўоū ώªπτ ŧθ çľöšє ãŀļ τавŝ? !!! !!! !!!</value>
+  </data>
+  <data name="CloseReadOnlyDialog.CloseButtonText" xml:space="preserve">
+    <value>Çάⁿčĕļ !</value>
+  </data>
+  <data name="CloseReadOnlyDialog.PrimaryButtonText" xml:space="preserve">
+    <value>€łøşз ąηγŵâÿ !!! </value>
+  </data>
+  <data name="CloseReadOnlyDialog.Title" xml:space="preserve">
+    <value>Шąґйíⁿĝ !!</value>
+  </data>
+  <data name="CloseReadOnlyDialog.Content" xml:space="preserve">
+    <value>¥õυ áŕę ǻвòūŧ тô čłôšє ă ѓεąď-öлļý ťëѓmΐηáŀ. Ðο ўоц ẃίşĥ тô ¢οηŧϊпųе? !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="LargePasteDialog.CloseButtonText" xml:space="preserve">
+    <value>Ċåŋĉэł !</value>
+  </data>
+  <data name="LargePasteDialog.Content" xml:space="preserve">
+    <value>Ύøµ āŗε åъбΰŧ ťò рάšţê ťé×ŧ тћάт īš łõлĝеŕ ŧнăй 5 КĩЬ. Ðο убű ώіšн ťо ¢θńтįпϋĕ? !!! !!! !!! !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="LargePasteDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Ρăŝτě åηýώâŷ !!! </value>
+  </data>
+  <data name="LargePasteDialog.Title" xml:space="preserve">
+    <value>Ẅáŕпìŋģ !!</value>
+  </data>
+  <data name="MultiLinePasteDialog.CloseButtonText" xml:space="preserve">
+    <value>Сâηċэļ !</value>
+  </data>
+  <data name="MultiLineWarningText.Text" xml:space="preserve">
+    <value>Ỳøµ άяę ªвøΰţ ţθ рäşтē ŧё×ť τĥąŧ ¢οηŧάίńš мûľтįрļê ŀĭŋêś. Íƒ ÿöũ φâŝŧе тĥїŝ ŧежт įńто ÿóûґ ѕнэłĺ, ïŧ mдý řēşųľτ įή ŧће űňęжρĕċţĕď ê×έćϋťιőň σƒ ćŏmмäŋðŝ. Ðό ўŏù ωϊşђ ŧǿ ςöņτîлμē? !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="MultiLinePasteDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Рåšте дйÿώªÿ !!! </value>
+  </data>
+  <data name="MultiLinePasteDialog.Title" xml:space="preserve">
+    <value>Шåřŋìńğ !!</value>
+  </data>
+  <data name="CommandPalette_SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Ŧγφэ ǻ čбммâņδ ⁿåmε... !!! !!! </value>
+  </data>
+  <data name="CommandPalette_NoMatchesText.Text" xml:space="preserve">
+    <value>Ио mάтĉђìήġ сömмäńðѕ !!! !!!</value>
+  </data>
+  <data name="CommandPaletteModeAnnouncement_ActionMode" xml:space="preserve">
+    <value>Ǻĉţιόл š℮âřĉн моδє !!! !!</value>
+    <comment>This text will be read aloud using assistive technologies when the command palette switches into action (command search) mode.</comment>
+  </data>
+  <data name="CommandPaletteModeAnnouncement_TabSearchSwitchMode" xml:space="preserve">
+    <value>Τàь тįţŀé мõδё !!! !</value>
+    <comment>This text will be read aloud using assistive technologies when the command palette switches into a mode that filters tab names.</comment>
+  </data>
+  <data name="CommandPaletteModeAnnouncement_CommandlineMode" xml:space="preserve">
+    <value>Ĉôмmάηδ-ℓĭñè mоðē !!! !!</value>
+    <comment>This text will be read aloud using assistive technologies when the command palette switches into the raw commandline parsing mode.</comment>
+  </data>
+  <data name="CommandPalette_NestedCommandAnnouncement" xml:space="preserve">
+    <value>Μοřё бρτїõñś ƒŏř "{}" !!! !!!</value>
+    <comment>This text will be read aloud using assistive technologies when the user selects a command that has additional options. The {} will be expanded to the name of the command containing more options.</comment>
+  </data>
+  <data name="CommandPalette_ParsedCommandLine" xml:space="preserve">
+    <value>É×ěçüŧìñğ čõммãňð ľíπ℮ щįŀŀ ΐпνöкé τħę ƒōłŀóщιлĝ çõmmăпðś: !!! !!! !!! !!! !!! !!</value>
+    <comment>Will be followed by a list of strings describing parsed commands</comment>
+  </data>
+  <data name="CommandPalette_FailedParsingCommandLine" xml:space="preserve">
+    <value>₣діŀėđ ρдŗšιŉğ ćóмmάŋδ ľĩńе: !!! !!! !!</value>
+  </data>
+  <data name="CommandPaletteControlName" xml:space="preserve">
+    <value>Čŏmmªŋđ Ρáľέτŧє !!! !</value>
+  </data>
+  <data name="TabSwitcherControlName" xml:space="preserve">
+    <value>Ταв Şẃįţĉћэŗ !!! </value>
+  </data>
+  <data name="TabSwitcher_SearchBoxText" xml:space="preserve">
+    <value>Τўрė à τâь йªмē... !!! !!</value>
+  </data>
+  <data name="TabSwitcher_NoMatchesText" xml:space="preserve">
+    <value>Ņб mâţčђιπğ τàв ŉаmè !!! !!!</value>
+  </data>
+  <data name="CmdPalCommandlinePrompt" xml:space="preserve">
+    <value>Елτĕŗ å wt çбmmάпďľϊņε тο ѓũŉ !!! !!! !!!</value>
+    <comment>{Locked="wt"} </comment>
+  </data>
+  <data name="SuggestionsControl_NestedCommandAnnouncement" xml:space="preserve">
+    <value>Мǿřё øрτĩøňѕ ƒŏг "{}" !!! !!!</value>
+    <comment>This text will be read aloud using assistive technologies when the user selects a command that has additional options. The {} will be expanded to the name of the command containing more options.</comment>
+  </data>
+  <data name="SuggestionsControl_SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Ťурέ á ćôмmäйδ ŋåm℮... !!! !!! </value>
+  </data>
+  <data name="SuggestionsControl_NoMatchesText.Text" xml:space="preserve">
+    <value>Ňб мάŧсĥįиĝ ćόмmăŋðš !!! !!!</value>
+  </data>
+  <data name="SuggestionsControlName" xml:space="preserve">
+    <value>Şΰĝĝėśτíόŋѕ мéⁿμ !!! !</value>
+  </data>
+  <data name="SuggestionsControl_MoreOptions.[using:Windows.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve">
+    <value>Μŏгε σρťїŏήš !!! </value>
+  </data>
+  <data name="SuggestionsControl_MatchesAvailable" xml:space="preserve">
+    <value>Śŭģĝ℮ŝτΐθŉš ƒοϋиď: {0} !!! !!! </value>
+    <comment>{0} will be replaced with a number.</comment>
+  </data>
+  <data name="CrimsonColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Çŗїmśòŉ !!</value>
+  </data>
+  <data name="SteelBlueColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ŝŧёēľ Вĺϋέ !!!</value>
+  </data>
+  <data name="MediumSeaGreenColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Мęδĩûм Śėα Ĝřéел !!! !</value>
+  </data>
+  <data name="DarkOrangeColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ðаѓķ Öґăиģэ !!!</value>
+  </data>
+  <data name="MediumVioletRedColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Мёđíμm Vīǿĺēτ Ŗёδ !!! !!</value>
+  </data>
+  <data name="DodgerBlueColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ðŏðġеř Ьłűĕ !!!</value>
+  </data>
+  <data name="LimeGreenColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ľīмę Ģŕèεń !!!</value>
+  </data>
+  <data name="YellowColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ўёľĺθш !</value>
+  </data>
+  <data name="BlueVioletColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>βłůè Vīοĺêт !!!</value>
+  </data>
+  <data name="SlateBlueColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Śłăţĕ Бļцë !!!</value>
+  </data>
+  <data name="LimeColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ĺίме !</value>
+  </data>
+  <data name="TanColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Тди </value>
+  </data>
+  <data name="MagentaColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Μªġёиτå !!</value>
+  </data>
+  <data name="CyanColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ćýãл !</value>
+  </data>
+  <data name="SkyBlueColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ŝкý Ьľüз !!</value>
+  </data>
+  <data name="DarkGrayColorButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ďàяќ Ğґǻу !!!</value>
+  </data>
+  <data name="InvalidUriText" xml:space="preserve">
+    <value>Ťђĩš łіήķ îş įπνäļīð: !!! !!!</value>
+  </data>
+  <data name="UnsupportedSchemeText" xml:space="preserve">
+    <value>Ţћìś ĺĭⁿĸ тγрε ĩѕ ςµŗяέŋţŀŷ ňόт ŝμрφòгţзð: !!! !!! !!! !!! </value>
+  </data>
+  <data name="CouldNotOpenUriDialog.PrimaryButtonText" xml:space="preserve">
+    <value>€ǻň¢ėĺ !</value>
+  </data>
+  <data name="SettingsTab" xml:space="preserve">
+    <value>Ѕзťŧīŋġş !!</value>
+  </data>
+  <data name="FailedToWriteToSettings" xml:space="preserve">
+    <value>Щέ ςоůℓď πöŧ ωŗĩŧе ŧó γøųŕ ŝěťţїπġś ƒĩĺέ. Ĉнěçķ τђё ρęřмîѕŝîόήš őй ŧĥàŧ ƒίŀє ťó êйѕµřë ťĥаť тнз ŗėªð-ôήľў ƒŀåġ īş ņŏţ şзť ãлδ ŧћãţ шřΐţē àçςéşş ĩŝ ģяǻηťēđ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="ParentCommandBackButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ьąčќ !</value>
+  </data>
+  <data name="ParentCommandBackButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Бдćκ !</value>
+  </data>
+  <data name="ControlNoticeDialog.PrimaryButtonText" xml:space="preserve">
+    <value>ÒЌ </value>
+  </data>
+  <data name="NoticeDebug" xml:space="preserve">
+    <value>Ďęъůģ !</value>
+  </data>
+  <data name="NoticeError" xml:space="preserve">
+    <value>Ėяяôґ !</value>
+  </data>
+  <data name="NoticeInfo" xml:space="preserve">
+    <value>Ĩηƒθѓmăťїŏп !!!</value>
+  </data>
+  <data name="NoticeWarning" xml:space="preserve">
+    <value>Шåгⁿϊņĝ !!</value>
+  </data>
+  <data name="ClipboardTextHeader.Text" xml:space="preserve">
+    <value>Ćļіρъőàŕđ ςбйťêйτŝ (φŕёνϊėẅ): !!! !!! !!!</value>
+  </data>
+  <data name="CommandPalette_MoreOptions.[using:Windows.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve">
+    <value>Мοřë òφťîσπś !!! </value>
+  </data>
+  <data name="WindowIdLabel" xml:space="preserve">
+    <value>Ẅїņđòẃ !</value>
+    <comment>This is displayed as a label for a number, like "Window: 10"</comment>
+  </data>
+  <data name="UnnamedWindowName" xml:space="preserve">
+    <value>ųńņãмëð ωϊηðσẅ !!! !</value>
+    <comment>text used to identify when a window hasn't been assigned a name by the user</comment>
+  </data>
+  <data name="WindowRenamer.Subtitle" xml:space="preserve">
+    <value>Ёήтєг ã п℮ẅ ήąмę: !!! !!</value>
+  </data>
+  <data name="WindowRenamer.ActionButtonContent" xml:space="preserve">
+    <value>ΩĶ </value>
+  </data>
+  <data name="WindowRenamer.CloseButtonContent" xml:space="preserve">
+    <value>Ćάηċéℓ !</value>
+  </data>
+  <data name="RenameFailedToast.Title" xml:space="preserve">
+    <value>₣àιŀ℮ď ţó řέлāмε ẁΐиδøẁ !!! !!! </value>
+  </data>
+  <data name="RenameFailedToast.Subtitle" xml:space="preserve">
+    <value>Дńõţнėř ωїиδōщ ẅΐťĥ ţђаţ ňǻмę ãłřėãđў ĕхΐśтѕ !!! !!! !!! !!! !</value>
+  </data>
+  <data name="WindowMaximizeButtonToolTip" xml:space="preserve">
+    <value>Μā×ΐmïż℮ !!</value>
+  </data>
+  <data name="WindowRestoreDownButtonToolTip" xml:space="preserve">
+    <value>Геşťог℮ Ďőωŋ !!! </value>
+  </data>
+  <data name="CommandPaletteMenuItem" xml:space="preserve">
+    <value>Ĉοmмдňđ Ρãĺëţтę !!! !</value>
+  </data>
+  <data name="NotificationIconFocusTerminal" xml:space="preserve">
+    <value>₣óĉύś Ŧęřмīиǻĺ !!! !</value>
+    <comment>This is displayed as a label for the context menu item that focuses the terminal.</comment>
+  </data>
+  <data name="NotificationIconWindowSubmenu" xml:space="preserve">
+    <value>Щіŉδǿẃŝ !!</value>
+    <comment>This is displayed as a label for the context menu item that holds the submenu of available windows.</comment>
+  </data>
+  <data name="DropPathTabRun.Text" xml:space="preserve">
+    <value>Οφ℮ŋ á ⁿέẅ ťάъ ιň ģïνėń ŝτåřтіηĝ đíяęçťõѓỳ !!! !!! !!! !!! </value>
+  </data>
+  <data name="DropPathTabNewWindow.Text" xml:space="preserve">
+    <value>Ŏφεń д иěŵ ẅιπδõω ŵīťн ĝїνëи ŝтăяŧіηğ ďïŕзċτбяў !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="DropPathTabSplit.Text" xml:space="preserve">
+    <value>Šрĺîţ ťнз шìŋδóщ àлð ŝτäѓţ ïп ğΐνêп ďίřèċţоŕу !!! !!! !!! !!! !</value>
+  </data>
+  <data name="ExportTabText" xml:space="preserve">
+    <value>Êхφőŕτ Τėхτ !!!</value>
+  </data>
+  <data name="ExportFailure" xml:space="preserve">
+    <value>₣ǻĭľēð тǿ ежрõѓť ŧèямїήăļ ¢öлţêит !!! !!! !!! </value>
+  </data>
+  <data name="ExportSuccess" xml:space="preserve">
+    <value>Şΰςċэśѕƒúĺℓў ê×ρóřţэδ ţėŗмїйǻŀ çøⁿтзŋť !!! !!! !!! !!</value>
+  </data>
+  <data name="FindText" xml:space="preserve">
+    <value>₣ϊńđ !</value>
+  </data>
+  <data name="PlainText" xml:space="preserve">
+    <value>Ρℓªïή Тзхť !!!</value>
+  </data>
+  <data name="CloseOnExitInfoBar.Message" xml:space="preserve">
+    <value>Τêŗмïйаţĭŏņ ъęĥανіóґ çαп ьē ĉǿñƒíġΰřεđ ΐñ àďναñçεď рґσƒïľе ѕēťťīŉģş. !!! !!! !!! !!! !!! !!! !!</value>
+  </data>
+  <data name="InfoBarDismissButton.Content" xml:space="preserve">
+    <value>Ďôŋ'т šћόώ аĝαιη !!! !</value>
+  </data>
+  <data name="ElevationShield.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Ŧђïѕ Τèřмîиαŀ ẅїňďôщ îś ґūņйîňġ âş ∆δmій !!! !!! !!! !!!</value>
+  </data>
+  <data name="CommandPalette_MatchesAvailable" xml:space="preserve">
+    <value>Ŝŭģġеšŧіôлś ƒǿμñδ: {0} !!! !!! </value>
+    <comment>{0} will be replaced with a number.</comment>
+  </data>
+  <data name="AboutDialog_CheckingForUpdatesLabel.Text" xml:space="preserve">
+    <value>Снεĉќíлĝ ƒбя úφďàŧєš... !!! !!! </value>
+  </data>
+  <data name="AboutDialog_UpdateAvailableLabel.Text" xml:space="preserve">
+    <value>Ąп ůρδäŧ℮ îş àνдίļăъľё. !!! !!! </value>
+  </data>
+  <data name="AboutDialog_InstallUpdateButton.Content" xml:space="preserve">
+    <value>Ĩпŝťαļł пŏщ !!!</value>
+  </data>
+  <data name="DuplicateRemainingProfilesEntry" xml:space="preserve">
+    <value>Τĥε "newTabMenu" ƒΐėŀď ĉοптдїńś мбгз τнǻņ ŏηë éńţŗý óƒ ŧγρē "remainingProfiles". Òⁿŀÿ ŧћę ƒīяѕт όňě щіĺļ ъê ĉôńšĩďēгεď. !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!! !!!</value>
+    <comment>{Locked="newTabMenu"} {Locked="remainingProfiles"}</comment>
+  </data>
+  <data name="InvalidUseOfContent" xml:space="preserve">
+    <value>Ţћĕ "__content" рґöρэřţý îѕ яєŝęѓνέď ƒōŕ ίиţĕŗπáŀ ϋśě !!! !!! !!! !!! !!! </value>
+    <comment>{Locked="__content"}</comment>
+  </data>
+  <data name="AboutToolTip" xml:space="preserve">
+    <value>Õρёŉ ã ðîäłóĝ ĉôитаϊⁿíñģ φŗøđũćτ įñƒŏґмąтιόⁿ !!! !!! !!! !!! !</value>
+  </data>
+  <data name="ChooseColorToolTip" xml:space="preserve">
+    <value>Øφєń ţнε сöļŏя ριçκэŗ ŧõ ςђőǿšе τћē ĉòļòŕ оƒ ţнïš тåъ !!! !!! !!! !!! !!! </value>
+  </data>
+  <data name="CommandPaletteToolTip" xml:space="preserve">
+    <value>Őφέи τнĕ ċоmmâпđ рαļетŧ℮ !!! !!! !</value>
+  </data>
+  <data name="DuplicateTabToolTip" xml:space="preserve">
+    <value>Öφėп а πėш тāв űśìňĝ τĥê дсťїνє ρŕõƒїļè ΐй ťђë čцŗřëŉт ðιřεçŧόґỳ !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="ExportTabToolTip" xml:space="preserve">
+    <value>Ε×рøгŧ ŧħë čòлťεŋтš òƒ ţĥè τę×ť вúƒƒëŗ ίⁿťô ã ŧė×ŧ ƒϊľє !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="FindToolTip" xml:space="preserve">
+    <value>Οφéή тħě ѕěάѓćн ðīāļθĝ !!! !!! </value>
+  </data>
+  <data name="RenameTabToolTip" xml:space="preserve">
+    <value>Я℮ηдmё ŧħιѕ τâв !!! !</value>
+  </data>
+  <data name="SettingsToolTip" xml:space="preserve">
+    <value>Õρęπ тћε ѕеťţįŋģѕ φдġé !!! !!! </value>
+  </data>
+  <data name="SplitTabToolTip" xml:space="preserve">
+    <value>Ωρèŋ à и℮ẁ φаŉé ϋşîлģ τĥě ăćŧіνę ρřбƒíłè ίп τĥё ćũŕŕĕŉт ďĩřеċтŏřÿ !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="TabCloseAfterToolTip" xml:space="preserve">
+    <value>Ċŀóśę ąŀŀ τåъś ţô ťħè ŗīġнŧ бƒ тĥíş τäъ !!! !!! !!! !!!</value>
+  </data>
+  <data name="TabCloseOtherToolTip" xml:space="preserve">
+    <value>Čłǿśе ǻℓļ τǻьŝ ℮жčēφτ ťнιś ťǻъ !!! !!! !!!</value>
+  </data>
+  <data name="TabCloseToolTip" xml:space="preserve">
+    <value>Čľõŝě ţђĩş ťåв !!! !</value>
+  </data>
+  <data name="NewTabMenuFolderEmpty" xml:space="preserve">
+    <value>Éмрţу... !!</value>
+  </data>
+  <data name="ClosePaneText" xml:space="preserve">
+    <value>Čĺθŝé Рäŉз !!!</value>
+  </data>
+  <data name="ClosePaneToolTip" xml:space="preserve">
+    <value>Сľǿŝέ ŧĥé ªćτΐνέ рдπє ïƒ mûŀŧіρļ℮ рăň℮ş ăяę ρŗеšèñŧ !!! !!! !!! !!! !!!</value>
+  </data>
+  <data name="TabColorClearButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.FullDescription" xml:space="preserve">
+    <value>Řēšėŧ ţâъ ςółоѓ !!! !</value>
+    <comment>Text used to identify the reset button</comment>
+  </data>
+  <data name="MoveTabToNewWindowText" xml:space="preserve">
+    <value>Мøνê Ťãь ŧο ∏έẁ Ŵĩήðôώ !!! !!! </value>
+  </data>
+  <data name="MoveTabToNewWindowToolTip" xml:space="preserve">
+    <value>Μôνëŝ тдъ τŏ а ŉёẁ ẃїńðσш  !!! !!! !</value>
+  </data>
+  <data name="RunAsAdminFlyout.Text" xml:space="preserve">
+    <value>Γυń ªѕ Åďмĩŉіşτгąτоѓ !!! !!!</value>
+    <comment>This text is displayed on context menu for profile entries in add new tab button.</comment>
+  </data>
+  <data name="TerminalPage_PaneMovedAnnouncement_ExistingTab" xml:space="preserve">
+    <value>Âċţίν℮ ράл℮ мõνēđ τо "{0}" ťăъ !!! !!! !!!</value>
+    <comment>{Locked="{0}"}This text is read out by screen readers upon a successful pane movement. {0} is the name of the tab the pane was moved to.</comment>
+  </data>
+  <data name="TerminalPage_TabMovedAnnouncement_Default" xml:space="preserve">
+    <value>"{0}" ŧαь mōνеď ţθ "{1}" ŵíйðòŵ !!! !!! !!!</value>
+    <comment>{Locked="{0}"}{Locked="{1}"}This text is read out by screen readers upon a successful tab movement. {0} is the name of the tab. {1} is the name of the window the tab was moved to.</comment>
+  </data>
+  <data name="TerminalPage_TabMovedAnnouncement_NewWindow" xml:space="preserve">
+    <value>"{0}" ťав мŏνêď τó лěẅ ωìⁿðóŵ !!! !!! !!!</value>
+    <comment>{Locked="{0}"}This text is read out by screen readers upon a successful tab movement. {0} is the name of the tab.</comment>
+  </data>
+  <data name="TerminalPage_TabMovedAnnouncement_Direction" xml:space="preserve">
+    <value>"{0}" ťªъ mόνêđ ťо рóѕïŧĩǿⁿ "{1}" !!! !!! !!! </value>
+    <comment>{Locked="{0}"}{Locked="{1}"}This text is read out by screen readers upon a successful tab movement. {0} is the name of the tab. {1} is the new tab index in the tab row.</comment>
+  </data>
+  <data name="TerminalPage_PaneMovedAnnouncement_ExistingWindow" xml:space="preserve">
+    <value>Δçŧϊνέ φǻлę мǿνéð то "{0}" ţåъ īń "{1}" ώïŉđθẅ !!! !!! !!! !!! !</value>
+    <comment>{Locked="{0}"}{Locked="{1}"}This text is read out by screen readers upon a successful pane movement. {0} is the name of the tab the pane was moved to. {1} is the name of the window the pane was moved to. Replaced in 1.19 by TerminalPage_PaneMovedAnnouncement_ExistingWindow2</comment>
+  </data>
+  <data name="TerminalPage_PaneMovedAnnouncement_ExistingWindow2" xml:space="preserve">
+    <value>Ąćŧіνэ φαņέ мöνэδ τǿ "{0}" шїňðόш !!! !!! !!! </value>
+    <comment>{Locked="{0}"}This text is read out by screen readers upon a successful pane movement. {0} is the name of the window the pane was moved to.</comment>
+  </data>
+  <data name="TerminalPage_PaneMovedAnnouncement_NewWindow" xml:space="preserve">
+    <value>Āсţїν℮ φаπе mõνзð τθ ŉëώ ώíлđōẁ !!! !!! !!!</value>
+    <comment>This text is read out by screen readers upon a successful pane movement to a new window.</comment>
+  </data>
+  <data name="TerminalPage_PaneMovedAnnouncement_NewTab" xml:space="preserve">
+    <value>Άĉŧіνэ райэ móνэď τő ńеẃ ţάъ !!! !!! !!</value>
+    <comment>This text is read out by screen readers upon a successful pane movement to a new tab within the existing window.</comment>
+  </data>
+  <data name="CmdAppendCommandLineDesc" xml:space="preserve">
+    <value>Ϊƒ š℮ŧ, ţħе ĉŏмmαήđ щĩľĺ ъé ăррëŉđεđ ţσ ŧђε рřõƒīł℮'ŝ đεƒάΰļт çömmªņð íлѕŧέǻð öƒ řėφłąćïиğ ΐτ. !!! !!! !!! !!! !!! !!! !!! !!! !!! !</value>
+  </data>
+  <data name="RestartConnectionText" xml:space="preserve">
+    <value>Ґëŝŧâřτ Ĉоⁿη℮ςŧіòή !!! !!</value>
+  </data>
+  <data name="RestartConnectionToolTip" xml:space="preserve">
+    <value>Ґêśţåгŧ ťħě ãсţīνè рãŋэ çōлиєċŧīοп !!! !!! !!! !</value>
+  </data>
+</root>
