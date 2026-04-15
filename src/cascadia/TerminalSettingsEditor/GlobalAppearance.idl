@@ -1,0 +1,18 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
+import "GlobalSettingsViewModel.idl";
+
+namespace Microsoft.Terminal.Settings.Editor
+{
+    runtimeclass GlobalAppearancePageNavigationState
+    {
+        GlobalSettingsViewModel Globals { get; };
+    };
+
+    [default_interface] runtimeclass GlobalAppearance : Windows.UI.Xaml.Controls.Page
+    {
+        GlobalAppearance();
+        GlobalSettingsViewModel Globals { get; };
+    }
+}
